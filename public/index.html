@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e7490">
+<title>نقاء — إدارة المغسلة</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230e7490'/%3E%3Cpath d='M16 7c4 4 7 7.2 7 11a7 7 0 0 1-14 0c0-3.8 3-7 7-11z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<section id="login" class="login">
+  <div class="login-side">
+    <div class="brand big"><span class="logo">ن</span><span>نقاء</span></div>
+    <h2>إدارة مغسلتك في مكان واحد</h2>
+    <ul class="login-list">
+      <li>أوردرات وخدمات وعدد قطع وأسعار</li>
+      <li>متابعة الحالة من الاستلام للتسليم</li>
+      <li>إيصال مطبوع لكل عميل</li>
+      <li>حساب شهري وكشف حساب بالدفعات</li>
+      <li>تقرير يومي بالإيراد والمستحق</li>
+    </ul>
+    <p class="login-foot">هادي سليم</p>
+  </div>
+  <div class="login-main">
+    <form id="loginForm" class="card login-card" autocomplete="on">
+      <h1>تسجيل الدخول</h1>
+      <p class="muted">ادخل ببيانات الموظف المسؤول عن الوردية</p>
+      <label class="field">اسم المستخدم
+        <input name="username" id="username" autocomplete="username" required>
+      </label>
+      <label class="field">كلمة المرور
+        <input name="password" id="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p id="loginError" class="error" role="alert"></p>
+      <button class="btn primary block" type="submit">دخول</button>
+      <p class="demo-hint">نسخة تجريبية — المستخدم <b>admin</b> وكلمة المرور <b>demo1234</b></p>
+    </form>
+  </div>
+</section>
+
+<div id="app" class="app hidden">
+  <aside id="sidebar" class="sidebar">
+    <div class="brand"><span class="logo">ن</span><span id="brandName">نقاء</span></div>
+    <nav id="nav" class="nav">
+      <button data-view="home" class="active">الرئيسية</button>
+      <button data-view="new-order">أوردر جديد</button>
+      <button data-view="orders">الأوردرات</button>
+      <button data-view="customers">العملاء</button>
+      <button data-view="reports">التقارير</button>
+      <button data-view="settings" data-admin="1">الإعدادات</button>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="who"><b id="userName">—</b><span id="userRole" class="muted small">—</span></div>
+      <button id="logoutBtn" class="btn ghost small">خروج</button>
+    </div>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn only-mobile" aria-label="القائمة">☰</button>
+      <div class="titles">
+        <h1 id="pageTitle">الرئيسية</h1>
+        <p id="pageSub" class="muted small"></p>
+      </div>
+      <div id="topActions" class="top-actions"></div>
+    </header>
+    <main id="view" class="view"></main>
+    <footer class="footer">هادي سليم</footer>
+  </div>
+</div>
+
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
