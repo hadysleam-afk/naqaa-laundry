@@ -1,0 +1,13 @@
+{
+  "name": "naqaa-laundry",
+  "version": "1.0.0",
+  "description": "نقاء — نظام إدارة مغسلة: أوردرات وخدمات وحالات وإيصالات وحساب شهري للعملاء وتقارير يومية. Node.js + SQLite بدون أي مكتبات خارجية.",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}
