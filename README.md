@@ -2,6 +2,8 @@
 
 ![Sign-in screen](docs/screenshots/login.png)
 
+![Owner dashboard](docs/screenshots/dashboard.png)
+
 [![Live demo](https://img.shields.io/badge/live%20demo-naqaa--laundry.onrender.com-0f766e)](https://naqaa-laundry.onrender.com)
 [![Node.js](https://img.shields.io/badge/Node.js-22.13%2B-339933)](https://nodejs.org/)
 [![SQLite](https://img.shields.io/badge/SQLite-built--in-003b57)](https://sqlite.org/)
