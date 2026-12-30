@@ -1,5 +1,7 @@
 # Naqaa — laundry management system (Arabic, RTL)
 
+> **Demo login:** this build seeds `admin` / `demo1234` for the demo. Before this system is pointed at a real laundry's data, delete that seed so the generated first-run password is the only way in.
+
 ![Sign-in screen](docs/screenshots/login.png)
 
 ![Owner dashboard](docs/screenshots/dashboard.png)
