@@ -6,13 +6,12 @@
 
 ![Owner dashboard](docs/screenshots/dashboard.png)
 
-[![Live demo](https://img.shields.io/badge/live%20demo-naqaa--laundry.onrender.com-0f766e)](https://naqaa-laundry.onrender.com)
 [![Node.js](https://img.shields.io/badge/Node.js-22.13%2B-339933)](https://nodejs.org/)
 [![SQLite](https://img.shields.io/badge/SQLite-built--in-003b57)](https://sqlite.org/)
 
 Orders, statuses, printed receipts, monthly customer statements and a daily revenue report for a carpet and blanket laundry — one Node.js process and one SQLite file, with no external libraries.
 
-**Live demo:** [naqaa-laundry.onrender.com](https://naqaa-laundry.onrender.com) — sample data. The free server sleeps, so the first load can take up to a minute.
+**Live demo:**  — sample data. The free server sleeps, so the first load can take up to a minute.
 
 ---
 
